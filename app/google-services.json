@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "92495207336",
+    "project_id": "project-4533e",
+    "storage_bucket": "project-4533e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:92495207336:android:d947902225c8fc88311b9d",
+        "android_client_info": {
+          "package_name": "com.example.floradeluxe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDR8qXqjcwDEcqwgd3V4KtKVL3UEjWQVl0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
